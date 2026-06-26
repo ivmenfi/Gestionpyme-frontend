@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GestionPyme – Dashboard</title>
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+  <div class="layout">
+    <aside class="sidebar">
+      <div class="sidebar-logo">GestionPyme <span>Panel de control</span></div>
+      <nav>
+        <a href="dashboard.html" class="activo">Dashboard</a>
+        <a href="productos.html">Productos</a>
+        <a href="servicios.html">Servicios</a>
+        <a href="usuarios.html">Usuarios</a>
+      </nav>
+      <div class="sidebar-footer">
+        <button class="btn-cerrar" id="btn-cerrar">Cerrar sesion</button>
+      </div>
+    </aside>
+    <main class="contenido">
+      <div class="topbar">
+        <h2>Dashboard</h2>
+        <span>Bienvenido, <strong id="nombre-usuario"></strong></span>
+      </div>
+      <div class="tarjetas">
+        <div class="tarjeta">
+          <div class="numero" id="cnt-usuarios">--</div>
+          <div class="etiqueta">Usuarios activos</div>
+        </div>
+        <div class="tarjeta">
+          <div class="numero" id="cnt-productos">--</div>
+          <div class="etiqueta">Productos registrados</div>
+        </div>
+        <div class="tarjeta">
+          <div class="numero" id="cnt-servicios">--</div>
+          <div class="etiqueta">Servicios activos</div>
+        </div>
+      </div>
+    </main>
+  </div>
+  <script src="js/api.js"></script>
+  <script src="js/dashboard.js"></script>
+</body>
+</html>

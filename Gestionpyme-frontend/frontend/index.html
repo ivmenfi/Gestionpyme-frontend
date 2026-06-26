@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GestionPyme – Inicio de sesion</title>
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+  <div class="auth-wrapper">
+    <div class="auth-card">
+      <h1>GestionPyme</h1>
+      <p class="subtitulo">Sistema de gestion para pequeñas y medianas empresas</p>
+      <form id="form-login">
+        <div class="form-group">
+          <label for="correo">Correo electronico</label>
+          <input type="email" id="correo" placeholder="correo@empresa.com" required>
+        </div>
+        <div class="form-group">
+          <label for="password">Contrasena</label>
+          <input type="password" id="password" placeholder="Ingrese su contrasena" required>
+        </div>
+        <p id="mensaje-error" style="color:#c0392b; font-size:.85rem; margin-bottom:.8rem;"></p>
+        <button type="submit" class="btn-primary">Ingresar</button>
+      </form>
+      <p class="enlace-registro">No tiene cuenta? <a href="registro.html">Registrese aqui</a></p>
+    </div>
+  </div>
+  <script src="js/api.js"></script>
+  <script src="js/login.js"></script>
+</body>
+</html>

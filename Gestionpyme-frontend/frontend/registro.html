@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GestionPyme – Registro</title>
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+  <div class="auth-wrapper">
+    <div class="auth-card">
+      <h1>GestionPyme</h1>
+      <p class="subtitulo">Crear nueva cuenta</p>
+      <form id="form-registro">
+        <div class="form-group">
+          <label for="nombre">Nombre completo</label>
+          <input type="text" id="nombre" placeholder="Nombre y apellido" required>
+        </div>
+        <div class="form-group">
+          <label for="correo">Correo electronico</label>
+          <input type="email" id="correo" placeholder="correo@empresa.com" required>
+        </div>
+        <div class="form-group">
+          <label for="password">Contrasena</label>
+          <input type="password" id="password" placeholder="Minimo 8 caracteres" required>
+          <div class="barra-fortaleza">
+            <div class="relleno" id="barra-relleno" style="width:0%"></div>
+          </div>
+          <p class="texto-fortaleza" id="texto-fortaleza"></p>
+        </div>
+        <div class="form-group">
+          <label for="rol">Rol</label>
+          <select id="rol">
+            <option value="usuario">Usuario</option>
+            <option value="admin">Administrador</option>
+          </select>
+        </div>
+        <p id="mensaje-error" style="color:#c0392b; font-size:.85rem; margin-bottom:.8rem;"></p>
+        <button type="submit" class="btn-primary">Registrar cuenta</button>
+      </form>
+      <p class="enlace-registro">Ya tiene cuenta? <a href="index.html">Iniciar sesion</a></p>
+    </div>
+  </div>
+  <script src="js/api.js"></script>
+  <script src="js/registro.js"></script>
+</body>
+</html>

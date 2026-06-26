@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GestionPyme – Productos</title>
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+  <div class="layout">
+    <aside class="sidebar">
+      <div class="sidebar-logo">GestionPyme <span>Gestion de productos</span></div>
+      <nav>
+        <a href="dashboard.html">Dashboard</a>
+        <a href="productos.html" class="activo">Productos</a>
+        <a href="servicios.html">Servicios</a>
+        <a href="usuarios.html">Usuarios</a>
+      </nav>
+      <div class="sidebar-footer">
+        <button class="btn-cerrar" id="btn-cerrar">Cerrar sesion</button>
+      </div>
+    </aside>
+    <main class="contenido">
+      <div class="topbar">
+        <h2>Productos</h2>
+        <span>Usuario: <strong id="nombre-usuario"></strong></span>
+      </div>
+      <div class="modulo-header">
+        <span>Listado de productos registrados</span>
+        <button class="btn-nuevo" id="btn-nuevo">Nuevo producto</button>
+      </div>
+      <div class="tabla-wrapper">
+        <table>
+          <thead>
+            <tr>
+              <th>ID</th><th>Nombre</th><th>Descripcion</th>
+              <th>Precio</th><th>Stock</th><th>Acciones</th>
+            </tr>
+          </thead>
+          <tbody id="tabla-productos"></tbody>
+        </table>
+      </div>
+    </main>
+  </div>
+
+  <div class="overlay" id="overlay-producto">
+    <div class="modal">
+      <div class="modal-header">
+        <h3 id="titulo-modal-producto">Nuevo producto</h3>
+        <button class="btn-cerrar-modal" id="btn-cerrar-modal">x</button>
+      </div>
+      <form id="form-producto">
+        <div class="form-group">
+          <label>Nombre</label>
+          <input type="text" id="prod-nombre" required>
+        </div>
+        <div class="form-group">
+          <label>Descripcion</label>
+          <input type="text" id="prod-descripcion">
+        </div>
+        <div class="form-group">
+          <label>Precio</label>
+          <input type="number" id="prod-precio" min="0" step="0.01" required>
+        </div>
+        <div class="form-group">
+          <label>Stock</label>
+          <input type="number" id="prod-stock" min="0" required>
+        </div>
+        <button type="submit" class="btn-primary">Guardar</button>
+      </form>
+    </div>
+  </div>
+
+  <div class="notificacion" id="notificacion"></div>
+  <script src="js/api.js"></script>
+  <script src="js/productos.js"></script>
+</body>
+</html>
